@@ -1,0 +1,6 @@
+{
+  "name": "Confines de la Tierra",
+  "description": "Panel administrativo integral para tostadora y mayorista de café especial en Bucaramanga: bodega, tostión, ventas, finanzas y equipo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

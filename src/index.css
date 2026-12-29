@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  /* Semantic Brand Palette — Confines de la Tierra */
+  --color-success: #354D25;
+  --color-on-success: #FFFFFF;
+  --color-warning: #904D12;
+  --color-on-warning: #FFFFFF;
+
+  --color-light-primary: #7F301E;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #9E4733;
+  --color-light-on-primary-container: #FFD4CA;
+
+  --color-light-secondary: #4C653B;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #CBE9B3;
+  --color-light-on-secondary-container: #506A3F;
+
+  --color-light-tertiary: #763A00;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #945015;
+  --color-light-on-tertiary-container: #FFD6BB;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #FFF8F6;
+  --color-light-on-background: #221917;
+  --color-light-surface: #FFF8F6;
+  --color-light-surface-dim: #E8D6D3;
+  --color-light-surface-bright: #FFF8F6;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FFF0ED;
+  --color-light-surface-container: #FCEAE6;
+  --color-light-surface-container-high: #F6E4E0;
+  --color-light-surface-container-highest: #F0DFDB;
+  --color-light-on-surface: #221917;
+  --color-light-surface-variant: #F8DCD6;
+  --color-light-on-surface-variant: #55423E;
+  --color-light-outline: #88726D;
+  --color-light-outline-variant: #DBC1BB;
+  --color-light-inverse-surface: #382E2C;
+  --color-light-inverse-on-surface: #FFEDE9;
+  --color-light-inverse-primary: #FFB4A3;
+
+  /* Typography */
+  --font-display: "Mulish", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Mulish", ui-sans-serif, system-ui, sans-serif;
+  --font-title: "Mulish", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom spacing helpers matching Stitch tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #FFF8F6;
+    color: #221917;
+    font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  button,
+  [role="button"],
+  a,
+  select {
+    cursor: pointer;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbars for tables and decks */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #DBC1BB;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #88726D;
+}
